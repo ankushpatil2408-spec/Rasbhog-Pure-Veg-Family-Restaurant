@@ -1,20 +1,135 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+🍽️ Rasbhog Pure Veg Family Restaurant Website
 
-# Run and deploy your AI Studio app
+📌 Project Overview
 
-This contains everything you need to run your app locally.
+A modern, responsive, and SEO-friendly restaurant website built for Rasbhog Pure Veg Family Restaurant, located in Raver, Maharashtra.
 
-View your app in AI Studio: https://ai.studio/apps/fdd970c6-ef93-4b64-837b-85fddee2f2dd
+The website showcases the restaurant's menu, special dishes, gallery, customer reviews, contact information, and Google Maps location to provide customers with a premium online experience.
 
-## Run Locally
+---
 
-**Prerequisites:**  Node.js
+✨ Features
 
+- Responsive Design
+- Modern User Interface
+- Hero Banner
+- About Us Section
+- Food Categories
+- Special Dishes
+- Menu Section
+- Customer Reviews
+- Image Gallery
+- Contact Form
+- Google Maps Integration
+- WhatsApp Button
+- Call Button
+- Sticky Navigation Bar
+- Smooth Scrolling
+- Hover Animations
+- SEO Friendly
+- Mobile Friendly
+- Fast Loading
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+---
+
+📄 Website Pages
+
+- Home
+- About
+- Menu
+- Special Dishes
+- Gallery
+- Reviews
+- Contact
+
+---
+
+🛠️ Technologies Used
+
+- HTML5
+- CSS3
+- JavaScript (ES6)
+
+---
+
+🎨 Design Highlights
+
+- Premium Restaurant Theme
+- Glassmorphism Effects
+- Smooth Animations
+- Modern Typography
+- Responsive Layout
+- Luxury Color Palette
+
+---
+
+📍 Business Information
+
+Restaurant Name:
+Rasbhog Pure Veg Family Restaurant
+
+Business Type:
+Pure Veg Family Restaurant
+
+Location:
+Burhanpur Road, Near V. S. Naik College, Raver, Maharashtra – 425508
+
+---
+
+🗺️ Google Maps
+
+The Contact page includes an embedded Google Map for easy navigation.
+
+---
+
+📱 Responsive Support
+
+- Desktop
+- Laptop
+- Tablet
+- Mobile Devices
+
+---
+
+🚀 Future Enhancements
+
+- Online Table Booking
+- Food Ordering System
+- Admin Dashboard
+- Online Payments
+- Customer Login
+- Loyalty Program
+- Email Notifications
+- AI Chat Assistant
+- Online Reservation System
+
+---
+
+📂 Project Structure
+
+project/
+│
+├── index.html
+├── about.html
+├── menu.html
+├── gallery.html
+├── contact.html
+│
+├── css/
+│   └── style.css
+│
+├── js/
+│   └── script.js
+│
+├── images/
+│
+└── README.md
+
+---
+
+📧 Contact
+
+For business inquiries, website customization, or support, please contact the restaurant directly.
+
+---
+
