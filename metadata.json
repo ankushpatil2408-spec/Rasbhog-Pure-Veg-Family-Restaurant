@@ -1,0 +1,6 @@
+{
+  "name": "Rasbhog Pure Veg Family Restaurant",
+  "description": "A premium, modern, responsive website for Rasbhog Pure Veg Family Restaurant, featuring an interactive menu, online reservations, gallery, and local reviews.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
